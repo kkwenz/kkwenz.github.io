@@ -116,10 +116,53 @@ function toggleAbstract(id) {
 
   <tr>
     <td width="15%" valign="top" align="center">
+      <video src="publications/avant.mp4" width="240" height="127" autoplay loop muted playsinline style="border-radius:0; margin-top:6px; margin-left:8px;"></video>
+    </td>
+
+    <td width="85%" valign="top" class="paper-block" style="padding-top:22px;">
+        <a href="https://arxiv.org/abs/2612.08199">
+          <heading>AVANT: Agentic Audio-Video Editing with Attention Control</heading>
+        </a><br>
+
+        <span class="authors" style="display:block; margin-top:8px;font-size:14px;">
+          <b>Wen Zhang</b>,
+          Jiacong Xu,
+          Dingqiang Ye,
+          Vishal M. Patel
+        </span>
+        <span style="font-size:14px;">
+          arXiv 2026
+        </span>
+
+      <div class="paper" id="avant">
+        <span class="paper-links" >
+          <a href="javascript:void(0);" onclick="toggleAbstract('avant_ab')">abstract</a> /
+          <a href="https://arxiv.org/abs/2612.08199" target="_blank">paper</a> /
+          <a href="https://kkwenz.github.io/AVANT/" target="_blank">project page</a>
+        </span>
+
+        <p id="avant_ab" align="justify" style="display:none; margin-top:6px;">
+          Visual and auditory information are closely intertwined in videos, making joint audio-video editing essential for coherent multimodal content manipulation.
+          However, existing research has largely focused on video-only editing, while joint editing methods often require costly training on large-scale paired data.
+          Pretrained audio-video generation models offer a promising foundation, but adapting them to precise, content-preserving editing remains challenging.
+          In this work, we propose AVANT, a training-free agentic framework for instruction-guided joint audio-video editing.
+          AVANT translates complex instructions into executable editing plans and adaptively orchestrates specialized perception and editing tools.
+          At its core, task-adaptive attention control selectively modulates the self-attention of the pretrained audio-video generator across task-specific denoising stages,
+          enabling precise modifications while preserving non-target content.
+          We further introduce AVANT-Bench, a benchmark covering diverse editing tasks with an emphasis on joint editing, together with a unified multi-dimensional evaluation protocol.
+          Extensive experiments demonstrate that AVANT consistently outperforms prior methods in editing accuracy, content preservation, and perceptual quality
+          while maintaining strong cross-modal consistency, highlighting the potential of pretrained generative models for flexible, controllable, and training-free joint editing.
+        </p>
+      </div>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="15%" valign="top" align="center">
       <img src="publications/recurrent-shell-game.gif" alt="sym" width="240" height="120" style="border-radius:0; margin-top:6px; margin-left:8px;">
     </td>
 
-    <td width="85%" valign="top" class="paper-block">
+    <td width="85%" valign="top" class="paper-block" style="padding-top:22px;">
         <a href="https://arxiv.org/abs/2611.25210">
           <heading>Recurrent Vision Language Models Solve the Shell Game</heading>
         </a><br>
